@@ -1,2 +1,1 @@
-# WINTER-XD
-WhatsApp bot multi device 
+# GOLDEN-MD-V1
